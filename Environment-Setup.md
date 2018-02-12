@@ -83,5 +83,10 @@ Set git push strategy
 ```sh
 $ git config --global push.default simple
 ```
+#### Git login  
+In order to avid the login part at any push into a repository a SSH key can be added to your git installation.  
+The key generation is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key).  
+Adding the key to your account is described [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
+
 ## Windows
 ## Mac
