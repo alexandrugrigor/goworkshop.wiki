@@ -1,6 +1,6 @@
 # Setting up your environment.
 This page covers the setup on 3 Operating Systems:
-* [Linux](#linux)
+* [Ubuntu](#ubuntu)
 * [Windows](#windows)
 * [Mac](#mac)
 
