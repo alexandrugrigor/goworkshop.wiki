@@ -19,8 +19,29 @@ tar -C /usr/local -xzf go1.9.4.linux-amd64.tar.gz
 ```
 After downloading and extracting Go. You will have to add Go to your path. You can do so by editing your `$HOME/.profile` file and add the following line: `export PATH=$PATH:/usr/local/go/bin`.  
 
-Check that Go is installed correctly by running a hello world program.  
+Test your installation by running a hello world program.  
+1. Create a workspace directory
+```sh
+mkdir $HOME/testWorkspace
+```
+2. Now make the directory `src/hello` inside your workspace
+```sh
+mkdir -p $HOME/testWorkspace/src/hello
+```
+3. In the `$HOME/testWorkspace/src/hello` create a file called hello.go
+```sh
+touch $HOME/testWorkspace/src/hello/hello.go
+```
+4. Open yhe file in your favorite editor and paste the following code snippet:
+```go
+package main
 
+import "fmt"
+
+func main() {
+    fmt.Printf("hello, world\n")
+}
+```
 
 ### 2. Install Visual Studio Go
 ### 3. Download git
