@@ -15,22 +15,22 @@ Please select the appropriate distribution based on your OS architecture:
 
 After downloading the archive, extract it into `usr/local`. For example (may be required to run this command with sudo): 
 ```sh
-tar -C /usr/local -xzf go1.9.4.linux-amd64.tar.gz
+$ tar -C /usr/local -xzf go1.9.4.linux-amd64.tar.gz
 ```
 After downloading and extracting Go. You will have to add Go to your path. You can do so by editing your `$HOME/.profile` file and add the following line: `export PATH=$PATH:/usr/local/go/bin`.  
 
 Test your installation by running a hello world program.  
 1. Create a workspace directory
 ```sh
-mkdir $HOME/testWorkspace
+$ mkdir $HOME/testWorkspace
 ```
 2. Now make the directory `src/hello` inside your workspace
 ```sh
-mkdir -p $HOME/testWorkspace/src/hello
+$ mkdir -p $HOME/testWorkspace/src/hello
 ```
 3. In the `$HOME/testWorkspace/src/hello` create a file called hello.go
 ```sh
-touch $HOME/testWorkspace/src/hello/hello.go
+$ touch $HOME/testWorkspace/src/hello/hello.go
 ```
 4. Open yhe file in your favorite editor and paste the following code snippet:
 ```go
@@ -44,7 +44,7 @@ func main() {
 ```
 5. Set GOPATH environment variable to point to your workspace
 ```sh
-export GOPATH=$HOME/testWorkspace
+$ export GOPATH=$HOME/testWorkspace
 ```
 6. Compile your hello world program:
 ```sh
@@ -57,7 +57,27 @@ $ ./hello
 hello, world
 ```
 
-### 2. Install Visual Studio Go
-### 3. Download git
+### 2. Download & install Visual Studio Code
+Visual studio can be downloaded from the official link: https://code.visualstudio.com/download  
+Select the .deb file (the download should start automatically).  
+Install the package using apt (assuming you downloaded it under ~/Downloads directory):
+```sh
+$ sudo apt install ~/Downloads/code_1.20.0-1518023506_amd64.deb
+```
+
+### 3. Install & setup git
+Before installing git, make sure you don't already have it installed. You can check this by running the command `sh
+git version` it should print it's version. If it's installed you can skip the install part.
+#### Installing Git
+You can install git by running the `sudo apt-get install git` command.
+#### Setup Git
+Set your git account e-mail:
+```sh
+$ git config --global user.email "your.email@provider.com"
+```
+Set your name
+```sh
+$ git config --global user.name "Your Name"
+```
 ## Windows
 ## Mac
