@@ -79,5 +79,9 @@ Set your name
 ```sh
 $ git config --global user.name "Your Name"
 ```
+Set git push strategy
+```sh
+$ git config --global push.default simple
+```
 ## Windows
 ## Mac
