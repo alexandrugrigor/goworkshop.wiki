@@ -42,6 +42,20 @@ func main() {
     fmt.Printf("hello, world\n")
 }
 ```
+5. Set GOPATH environment variable to point to your workspace
+```sh
+export GOPATH=$HOME/testWorkspace
+```
+6. Compile your hello world program:
+```sh
+$ cd $GOPATH/src/hello
+$ go build
+```
+7. Run your hello world program
+```sh
+$ ./hello
+hello, world
+```
 
 ### 2. Install Visual Studio Go
 ### 3. Download git
